@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="05_min_max"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="N ta butun sonning eng kichik va eng katta qiymati"/>
+        <attribute name="saved" value="2026-12-13 23:10:00 "/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i, son, kichik, katta" type="Integer" array="False" size=""/>
+            <output expression="&quot;Butun sonlar sonini kiriting (N):&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n &lt;= 0">
+                <then>
+                    <output expression="&quot;Xato: N kamida 1 bolishi kerak&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;1-sonni kiriting:&quot;" newline="True"/>
+                    <input variable="son"/>
+                    <assign variable="kichik" expression="son"/>
+                    <assign variable="katta" expression="son"/>
+                    <for variable="i" start="2" end="n" direction="inc" step="1">
+                        <output expression="i &amp; &quot;-sonni kiriting:&quot;" newline="True"/>
+                        <input variable="son"/>
+                        <if expression="son &lt; kichik">
+                            <then>
+                                <assign variable="kichik" expression="son"/>
+                            </then>
+                        </if>
+                        <if expression="son &gt; katta">
+                            <then>
+                                <assign variable="katta" expression="son"/>
+                            </then>
+                        </if>
+                    </for>
+                    <output expression="&quot;Eng kichik son: &quot; &amp; kichik" newline="True"/>
+                    <output expression="&quot;Eng katta son: &quot; &amp; katta" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
