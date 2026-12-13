@@ -1,11 +1,11 @@
 try:
     n = int(input("Butun sonlar sonini kiriting (N): "))
 except ValueError:
-    print("Xato: N musbat butun son bo‘lishi kerak.")
+    print("Xato: N musbat butun son bolishi kerak.")
     raise SystemExit(1)
 
 if n <= 0:
-    print("Xato: N kamida 1 bo‘lishi kerak.")
+    print("Xato: N kamida 1 bolishi kerak.")
     raise SystemExit(1)
 
 sonlar = []
