@@ -1,9 +1,5 @@
-# N ta butun sonning minimumi va maksimumi
+# N ta butun sonning eng kichik va eng katta qiymati
 
-Kiritilgan butun sonlar orasidan eng kichigi va eng kattasini topadi.
+N ta butun son orasidan eng kichik va eng katta qiymatni topadi.
 
-## Ishga tushirish
-
-``powershell
-py .\05_min_max.py
-``n
+Ishga tushirish: py .\05_min_max.py
